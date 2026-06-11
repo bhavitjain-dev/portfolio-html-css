@@ -1,0 +1,326 @@
+body {
+  text-align: center;
+  padding: 0;
+  margin: 0;
+  font-family: "Cabin", sans-serif;
+}
+
+.gradient-background {
+  background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+  background-size: 400% 400%;
+  animation: gradient 15s ease infinite;
+}
+
+@keyframes gradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.top-container {
+  min-height: 50vh;
+  position: relative;
+  margin: 0;
+}
+
+h1 {
+  margin: 0;
+  padding-top: 100px;
+  color: white;
+  font-family: "Sarina", cursive;
+  font-size: 6rem;
+}
+
+h2 {
+  margin: 0;
+  color: white;
+  font-size: 2rem;
+}
+
+.dev {
+  text-decoration: underline;
+}
+
+.wave {
+  font-size: 4rem;
+}
+
+.code-logo {
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  bottom: 50px;
+  right: 3%;
+  opacity: 0.6;
+}
+
+.middle-container {
+  margin: 40px 0;
+  padding: 0;
+}
+
+.profile-pic {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+
+.hello-title {
+  font-size: 4rem;
+  margin: 0;
+  color: #5f84aa;
+  margin-bottom: 30px;
+}
+
+.about-text {
+  font-size: 1rem;
+  width: 40%;
+  margin: 0 auto;
+  line-height: 2;
+}
+
+hr {
+  border: solid #d2c4b4 1px;
+  border-bottom: none;
+  width: 4%;
+  margin: 80px auto;
+}
+
+.skills-title {
+  font-size: 4rem;
+  color: #5f84aa;
+  padding-bottom: 10px;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: 0.5fr 1fr;
+  grid-template-rows: repeat(1, 1fr);
+  width: 50%;
+  margin: 60px auto 0 auto;
+  text-align: left;
+  row-gap: 2rem;
+}
+
+.image-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.grid-image {
+  height: 150px;
+  width: 150px;
+}
+
+h3 {
+  font-size: 2rem;
+  color: #aacddc;
+}
+
+p {
+  font-size: 1.25rem;
+  line-height: 2;
+}
+
+li {
+  font-size: 1.25rem;
+}
+
+.about-title {
+  font-size: 4rem;
+  color: #5f84aa;
+  padding-bottom: 10px;
+}
+
+.btn {
+  color: white;
+  background: #5f84aa;
+  background-image: linear-gradient(to bottom, #5f84aa, #81a6c6);
+  font-size: 20px;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: opacity 0.2s ease;
+}
+
+.btn:hover {
+  opacity: 0.8;
+}
+
+.contact-message {
+  margin: 40px auto 60px;
+}
+
+.bottom-container {
+  background-color: #81a6c6;
+  padding: 50px 0 20px;
+}
+
+.footer-link {
+  color: white;
+  margin: 10px 20px;
+  text-decoration: none;
+}
+
+.footer-link:hover {
+  opacity: 0.5;
+}
+
+.copyright {
+  color: white;
+  font-size: 0.75rem;
+  padding: 20px 0;
+}
+
+ul {
+  line-height: 2;
+}
+
+@media (max-width: 768px) {
+  .top-container {
+    min-height: 40vh;
+    position: relative;
+    margin: 0;
+  }
+
+  h1 {
+    font-size: 3rem;
+  }
+
+  h2 {
+    font-size: 1.2rem;
+    padding-top: 20px;
+    padding-left: 100px;
+    padding-right: 100px;
+  }
+
+  .wave {
+    font-size: 2rem;
+  }
+
+  .code-logo {
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    bottom: 25px;
+    right: 3%;
+    opacity: 0.6;
+  }
+
+  .profile-pic {
+    width: 175px;
+    height: 175px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+  }
+
+  .hello-title {
+    font-size: 2.5rem;
+    padding-top: 20px;
+  }
+
+  .about-text {
+    width: 90%;
+    line-height: 2;
+  }
+
+  hr {
+    margin: 50px auto;
+  }
+
+  .skills-title {
+    font-size: 2.5rem;
+  }
+
+  .skills-grid {
+    width: 90%;
+    margin: 30px auto 0 auto;
+    row-gap: 1rem;
+    grid-template-columns: 1fr;
+  }
+
+  .grid-image {
+    height: 130px;
+    width: 130px;
+  }
+
+  .about-title {
+    font-size: 2.5rem;
+  }
+
+  h3 {
+    font-size: 1rem;
+  }
+
+  p {
+    font-size: 0.75rem;
+  }
+
+  li {
+    font-size: 0.75rem;
+  }
+
+  .contact-message {
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    font-size: 1rem;
+  }
+
+  .footer-link {
+    margin: 30px 40px;
+  }
+}
+
+@media (max-width: 992px) and (min-width: 769px) {
+  h1 {
+    font-size: 4rem;
+  }
+
+  .wave {
+    font-size: 3rem;
+  }
+
+  h2 {
+    font-size: 1.6rem;
+    padding-top: 30px;
+    padding-left: 100px;
+    padding-right: 100px;
+  }
+
+  .code-logo {
+    width: 75px;
+    height: 75px;
+  }
+
+  .hello-title {
+    font-size: 3rem;
+  }
+
+  .skills-title {
+    font-size: 3rem;
+  }
+
+  .skills-grid {
+    width: 75%;
+    margin: 40px auto 0 auto;
+  }
+
+  .about-title {
+    font-size: 3rem;
+  }
+
+  .contact-message {
+    margin-left: 50px;
+    margin-right: 50px;
+  }
+}
